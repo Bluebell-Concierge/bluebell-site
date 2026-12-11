@@ -95,14 +95,14 @@ export function Services() {
               <CardContent className="space-y-3">
                 <div className="space-y-2">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-2xl font-bold text-primary">€20-€40</span>
+                    <span className="text-2xl font-bold text-primary">€45</span>
                     <span className="text-sm text-muted-foreground">/hour</span>
                   </div>
                   <p className="text-sm text-muted-foreground">Online tasks</p>
                 </div>
                 <div className="space-y-2 pt-2 border-t border-border">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-2xl font-bold text-primary">€25-€60</span>
+                    <span className="text-2xl font-bold text-primary">€35-€60</span>
                     <span className="text-sm text-muted-foreground">/hour</span>
                   </div>
                   <p className="text-sm text-muted-foreground">In-person errands</p>
@@ -122,19 +122,19 @@ export function Services() {
               <CardContent className="space-y-3">
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-muted-foreground">Travel Itinerary (3-5 days)</span>
-                  <span className="font-semibold text-primary">€150</span>
+                  <span className="font-semibold text-primary">€180</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-muted-foreground">Document Filing</span>
-                  <span className="font-semibold text-primary">€50</span>
+                  <span className="font-semibold text-primary">€70</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-muted-foreground">Appointment Scheduling (10)</span>
-                  <span className="font-semibold text-primary">€40</span>
+                  <span className="font-semibold text-primary">€70</span>
                 </div>
                 <div className="flex justify-between items-center">
                   <span className="text-sm text-muted-foreground">Event Planning (small)</span>
-                  <span className="font-semibold text-primary">€200+</span>
+                  <span className="font-semibold text-primary">€280+</span>
                 </div>
               </CardContent>
             </Card>
@@ -152,21 +152,21 @@ export function Services() {
                 <div className="space-y-1">
                   <div className="flex justify-between items-baseline">
                     <span className="font-semibold text-foreground">Basic Plan</span>
-                    <span className="text-lg font-bold text-primary">€150/mo</span>
+                    <span className="text-lg font-bold text-primary">€210/mo</span>
                   </div>
                   <p className="text-xs text-muted-foreground">Up to 5 hours</p>
                 </div>
                 <div className="space-y-1 pt-2 border-t border-border">
                   <div className="flex justify-between items-baseline">
                     <span className="font-semibold text-foreground">Standard Plan</span>
-                    <span className="text-lg font-bold text-primary">€300/mo</span>
+                    <span className="text-lg font-bold text-primary">€480/mo</span>
                   </div>
                   <p className="text-xs text-muted-foreground">Up to 12 hours</p>
                 </div>
                 <div className="space-y-1 pt-2 border-t border-border">
                   <div className="flex justify-between items-baseline">
                     <span className="font-semibold text-foreground">Premium Plan</span>
-                    <span className="text-lg font-bold text-primary">€500/mo</span>
+                    <span className="text-lg font-bold text-primary">€760/mo</span>
                   </div>
                   <p className="text-xs text-muted-foreground">20+ hours, priority support</p>
                 </div>
