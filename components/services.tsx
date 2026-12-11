@@ -95,14 +95,14 @@ export function Services() {
               <CardContent className="space-y-3">
                 <div className="space-y-2">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-2xl font-bold text-primary">€45</span>
+                    <span className="text-2xl font-bold text-primary">€35</span>
                     <span className="text-sm text-muted-foreground">/hour</span>
                   </div>
                   <p className="text-sm text-muted-foreground">Online tasks</p>
                 </div>
                 <div className="space-y-2 pt-2 border-t border-border">
                   <div className="flex items-baseline gap-2">
-                    <span className="text-2xl font-bold text-primary">€35-€60</span>
+                    <span className="text-2xl font-bold text-primary">€45</span>
                     <span className="text-sm text-muted-foreground">/hour</span>
                   </div>
                   <p className="text-sm text-muted-foreground">In-person errands</p>
